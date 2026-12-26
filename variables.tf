@@ -1,15 +1,15 @@
 variable "project_name" {
-    default = "expense"
+  default = "expense"
 }
 variable "environment" {
-  default     = "dev"
+  default = "dev"
 }
 
 variable "common_tags" {
-  default     =  {
-    Project = "expense"
+  default = {
+    Project     = "expense"
     Environment = "dev"
-    Terraform = "true"
+    Terraform   = "true"
   }
 }
 
@@ -23,4 +23,8 @@ variable "private_subnet_cidrs" {
 
 variable "database_subnet_cidrs" {
   default = ["10.0.21.0/24", "10.0.22.0/24"]
+}
+
+variable "is_peering_required" {
+  default = true
 }

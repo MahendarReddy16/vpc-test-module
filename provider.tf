@@ -6,9 +6,9 @@ terraform {
     }
   }
   backend "s3" {
-    bucket = "devsecoops-s3-remote-state"
-    key    = "expense-vpc"
-    region = "us-east-1"
+    bucket         = "devsecoops-s3-remote-state"
+    key            = "expense-vpc"
+    region         = "us-east-1"
     dynamodb_table = "devsecoops-locking"
     # use_lockfile = "true"
   }
@@ -16,7 +16,7 @@ terraform {
 
 # Configure the AWS Provider
 provider "aws" {
-    # Configuration options
-    region = "us-east-1"
+  # Configuration options
+  region = "us-east-1"
 }
 
