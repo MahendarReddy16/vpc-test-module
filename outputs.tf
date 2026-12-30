@@ -14,7 +14,7 @@ output "vpc_id_user" {
 #   value = module.vpc.main_route_table_info
 # }
 
-output "public_subnet_ids" {
+output "public_subnet" {
   value = module.vpc.public_subnet_ids
 }
 
